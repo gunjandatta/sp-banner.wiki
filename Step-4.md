@@ -28,6 +28,8 @@ Copy the solution assets to the CDN ```https://[tenant].sharepoint.com/clientsid
 
 [[https://github.com/gunjandatta/sp-banner/blob/master/images/spfxAssets.png|alt=spfx assets]]
 
+[[https://github.com/gunjandatta/sp-banner/blob/master/images/cdnLibrary.png|alt=cdn library]]
+
 ### Upload Solution to App Catalog
 
 Access the tenant's app catalog and upload the package located in the ```sharepoint\solution``` folder.
