@@ -42,7 +42,7 @@ Select the option to deploy the solution, if the pop-up doesn't automatically di
 
 [[https://github.com/gunjandatta/sp-banner/blob/master/images/deploySolution.png|alt=deploy solution]]
 
-### Test Page
+### Test
 
 Access a modern page and validate that the banner is displayed in IE.
 
