@@ -20,6 +20,6 @@ Enter the following options:
 * Application Customizer Name: **SPBanner**
 * Application Customizer Description: **Displays a banner in IE**
 
-[[https://github.com/gunjandatta/sp-banner-2013/blob/master/images/createProject.png|alt=create project]]
+[[https://github.com/gunjandatta/sp-banner/blob/master/images/createProject.png|alt=create project]]
 
 ### [[Next Step|Step 2]]
