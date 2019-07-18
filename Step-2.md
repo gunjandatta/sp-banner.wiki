@@ -51,4 +51,6 @@ Create a test page, for testing the solution without deploying it.
 
 Update the ```cdnBasePath``` to the O365 CDN url ```https://dattabase.sharepoint.com/clientsideassets/sp-banner```.
 
+_Although the path should be the CDN url, it may take time for the file to be available. For this example, we will use the actual path to ensure it's loaded. The url should be ```https://publiccdn.sharepoint.com/dattabase.sharepoint.com/clientsideassets/sp-banner/sp-banner.js```._
+
 ### [[Next Step|Step 3]]
