@@ -16,7 +16,7 @@ Update the project configuration to reference the ```sp-banner.js``` from the []
     }
   },
 ```
-_Although the path should be the CDN url, it will take time for the file to be available. For this example, we will use the actual path. You should update this url to ```https://**publiccdn.sharepoint.com/**dattabase.sharepoint.com/clientsideassets/sp-banner/sp-banner.js```._
+_Although the path should be the CDN url, it will take time for the file to be available. For this example, we will use the actual path. You should update this url to ```https://publiccdn.sharepoint.com/dattabase.sharepoint.com/clientsideassets/sp-banner/sp-banner.js```._
 
 ### config/package-solution.json
 
