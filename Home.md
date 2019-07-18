@@ -12,7 +12,7 @@ demo will give a step-by-step tutorial of creating a custom banner that displays
 
 ### [O365 CDN](https://docs.microsoft.com/en-us/office365/enterprise/use-office-365-cdn-with-spo)
 
-This solution utilizes the O365 CDN to store the SPFx assets.
+This solution utilizes the O365 CDN to store the SPFx assets. It is linked to a library in the root web (Client Side Assets) with a url of ```https://[tenant].sharepoint.com/clientsideassets```.
 
 ## Overview
 
