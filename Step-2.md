@@ -6,7 +6,7 @@
 
 ### config/config.json
 
-Update the project configuration to reference the ```sp-banner.js``` from the []() solution library as an external resource. This will ensure we do not duplicate the code.
+Update the project configuration to reference the ```sp-banner.js``` from the [previous example](https://github.com/gunjandatta/sp-banner-2013/wiki) solution library as an external resource. This will ensure we do not duplicate the code.
 
 ```
   "externals": {
